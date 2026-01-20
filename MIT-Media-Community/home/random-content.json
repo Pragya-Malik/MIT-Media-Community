@@ -1,0 +1,22 @@
+[
+  {
+    "type": "meme",
+    "image": "https://i.imgur.com/3e4zWkH.png",
+    "title": "When you fix one bug and 3 more appear"
+  },
+  {
+    "type": "quote",
+    "quote": "Talk is cheap. Show me the code.",
+    "author": "Linus Torvalds"
+  },
+  {
+    "type": "fact",
+    "title": "Python was named after 'Monty Python’s Flying Circus', not the snake!",
+    "source": "Wikipedia"
+  },
+  {
+    "type": "meme",
+    "image": "https://i.imgur.com/5plf7rW.jpeg",
+    "title": "CSS struggles are real"
+  }
+]
