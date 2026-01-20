@@ -1,0 +1,27 @@
+[
+  {
+    "type": "meme",
+    "image": "https://cdn.pixabay.com/photo/2017/01/31/13/14/computer-2028331_1280.png",
+    "title": "When your code runs perfectly on the first try"
+  },
+  {
+    "type": "quote",
+    "quote": "Programs must be written for people to read, and only incidentally for machines to execute.",
+    "author": "Harold Abelson"
+  },
+  {
+    "type": "fact",
+    "title": "JavaScript was created in just 10 days by Brendan Eich in 1995!",
+    "source": "Mozilla"
+  },
+  {
+    "type": "meme",
+    "image": "https://cdn.pixabay.com/photo/2016/06/24/10/47/laptop-1478822_1280.jpg",
+    "title": "CSS developers when flexbox doesn’t flex"
+  },
+  {
+    "type": "quote",
+    "quote": "The best error message is the one that never shows up.",
+    "author": "Thomas Fuchs"
+  }
+]
